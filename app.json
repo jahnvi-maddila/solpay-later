@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "SolPay Later",
+    "slug": "solpay-later",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "solpaylater",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFB6C1"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.solpaylater.app"
+    },
+    "android": {
+      "package": "com.solpaylater.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFB6C1"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.INTERNET"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "SolPay Later needs camera access to scan merchant QR codes for instant Pay-in-4 checkouts."
+        }
+      ]
+    ],
+    "extra": {
+      "rpcEndpoint": "https://api.devnet.solana.com",
+      "cluster": "devnet"
+    }
+  }
+}
