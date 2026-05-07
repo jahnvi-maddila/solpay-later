@@ -17,6 +17,10 @@ SolPay Later brings the BNPL UX that Klarna and Affirm pioneered to Solana Mobil
 - When each installment is due, sign it in one tap — no card networks, no late-fee traps
 
 For the hackathon every transaction lands on **Solana devnet** so you can demo it without real funds. Swap one constant in `src/solana/connection.ts` to ship to mainnet.
+# VIDEO
+https://drive.google.com/file/d/1W_jJrS_Vid8exwB157HAK0NfNqvNc3ia/view?usp=sharing
+https://drive.google.com/file/d/1Yja_ZgFMnB5xBRhmYVWvxeN9MB815gil/view?usp=sharing
+https://drive.google.com/file/d/1Lgdw3t8cWmERw5QR1R3i7ZG6REOxO-FP/view?usp=sharing
 
 ## Why it qualifies for the Solana Mobile Track
 
